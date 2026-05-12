@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clean, Simple Minimalist Logo -->
+    <path
+        android:fillColor="#8E9775"
+        android:pathData="M54,20A34,34 0,1,1 54,88A34,34 0,1,1 54,20Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,40L44,68M64,40L64,68M44,54L64,54"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeColor="#FFFFFF" />
+</vector>
